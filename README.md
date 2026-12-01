@@ -1,4 +1,4 @@
-# Wowk · 命令行版 DeepSeek 小鲸鱼
+# Wowk · harness #
 
 一个跑在 Windows PowerShell 里的极简 harness。
 支持本地长期记忆、热重载、模块化工具库。
