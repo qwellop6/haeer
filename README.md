@@ -96,9 +96,3 @@ haeer/
 - 只支持 Windows
 - 对话历史保存在内存里，关掉窗口就没了（长期事实靠 `memory.json`）
 - `run_powershell` 会真的在本机执行命令，请注意模型可能调用的操作
-
----
-
-## License
-
-MIT
